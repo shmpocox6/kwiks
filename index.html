@@ -759,9 +759,9 @@
             let currentFillId = 10;
 
             const uiImgComplete = new Image();
-            uiImgComplete.src = 'gamecomplete.webp';
+            uiImgComplete.src = 'assets/images/gamecomplete.webp';
             const uiImgGameOver = new Image();
-            uiImgGameOver.src = 'gameover.webp';
+            uiImgGameOver.src = 'assets/images/gameover.webp';
 
             let state = {
                 level: 1,
@@ -907,8 +907,8 @@
                 });
 
                 let orientation = (canvas.width > canvas.height) ? 'landscape' : 'portrait';
-                img.src = `${state.level}-${orientation}.webp`;
-                img.onerror = () => { img.src = `1-${orientation}.webp`; };
+                img.src = `assets/images/${state.level}-${orientation}.webp`;
+                img.onerror = () => { img.src = `assets/images/1-${orientation}.webp`; };
             }
 
             window.addEventListener('resize', () => {
@@ -931,11 +931,11 @@
                 resizeCanvas();
 
                 let orientation = (canvas.width > canvas.height) ? 'landscape' : 'portrait';
-                img.src = `${state.level}-${orientation}.webp`;
+                img.src = `assets/images/${state.level}-${orientation}.webp`;
                 img.onerror = () => {
-                    img.src = `1-${orientation}.webp`;
+                    img.src = `assets/images/1-${orientation}.webp`;
                 };
-
+                
                 grid = Array.from({ length: ROWS }, () => Array(COLS).fill(0));
                 totalEmptyCells = 0;
                 currentFillId = 11;
