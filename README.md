@@ -1,31 +1,14 @@
-KWIKS! — HTML5 Tribute
-
-A lightweight, non-commercial HTML5 recreation of the classic 1990s Windows game Kwiks — originally created by Michael and his brother, and rebuilt nearly 30 years later to keep those childhood memories alive.
-
-Play Online
-
-Play directly in your browser (no installation or sign-in required):
-
-👉 Play KWIKS! on GitHub Pages
-
-Gameplay & Controls
-
-Draw lines across the board to claim at least 75% of the area and reveal the hidden picture while avoiding the sparks.
-
-Desktop: Use the Arrow keys or WASD to move and draw; press Enter or Space to confirm menus and advance levels.
-
-Mobile / Tablet: Swipe in any direction to move and draw. Works seamlessly in both portrait and landscape orientations.
-
-Fullscreen: Launches in fullscreen when starting a game, with a quick button to re-enter fullscreen if exited.
-
-Built With
-
-Pure HTML5 Canvas, CSS, and Vanilla JavaScript (Single-Page Application)
-
-Web Audio API for retro sound effects and background music
-
-Zero external dependencies, zero backend, and zero tracking — everything runs locally in your browser
-
-Credits & Note
-
-This project is strictly a personal, non-commercial fan tribute. All credit for the original concept, style, and lasting memories belongs to Michael and his brother, the creators of the original Kwiks.
+<div align="center">⚡ KWIKS! — HTML5 Arcade Tribute ⚡A loving, non-commercial browser recreation of the classic 1990s Windows game KwiksOriginally created by Michael & his brother — remembered and rebuilt nearly 30 years later.<p>
+<a href="https://shmpocox6.github.io/kwiks/">
+<img src="https://img.shields.io/badge/▶_PLAY_NOW-GitHub_Pages-00c853?style=for-the-badge&logo=githubpages&logoColor=white" alt="Play Now on GitHub Pages" />
+</a>
+</p><p>
+<img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 Canvas" />
+<img src="https://img.shields.io/badge/Vanilla-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Vanilla JavaScript" />
+<img src="https://www.google.com/search?q=https://img.shields.io/badge/Audio-Web_Audio_API-5C2D91%3Fstyle%3Dflat-square" alt="Web Audio API" />
+<img src="https://www.google.com/search?q=https://img.shields.io/badge/Dependencies-Zero-00aaff%3Fstyle%3Dflat-square" alt="Zero Dependencies" />
+<img src="https://www.google.com/search?q=https://img.shields.io/badge/Plays_On-Desktop_%2526_Mobile-ff5722%3Fstyle%3Dflat-square" alt="Desktop and Mobile" />
+</p></div>🕹️ "Some childhood games never really leave you. Almost three decades after playing Kwiks on Windows XP with family, this little tribute brings back the strange music, the sparks, and the thrill of revealing every hidden picture — right in a modern browser."🎮 How to PlayDraw lines across the dark void to carve out territory and uncover the hidden picture underneath.Claim at least 75% of the board to clear each level — without letting a spark touch you or your active white line!🕹️ ControlsPlatformMovementMenus & Next LevelOrientation💻 DesktopArrow Keys or W A S DEnter / Space / ClickLandscape / Windowed📱 Mobile & TabletSwipe in any directionTap anywherePortrait & Landscape✨ Meet the SparksSparkBehavior🔴 Red SparkFast, energetic bouncer that ricochets unpredictably across open space.🔵 Blue SparkSteady cruiser that adds pressure as the safe area shrinks.🟢 Green SparkLeaves a glowing trail and occasionally shifts direction toward your active line — watch your back!🌟 Highlights🚀 True Single-Page App (SPA): Instant, native-like transitions between intro, menu, and gameplay with zero page reloads.🖥️ Auto Fullscreen: Enters fullscreen when you hit START GAME, with a handy floating button to jump back in if you exit.🔄 Seamless Portrait & Landscape: Rotate your phone mid-level — the board and artwork adapt automatically without losing progress.🎵 Retro Audio & Music: Original-style menu and gameplay tracks plus arcade sound effects powered by the Web Audio API.🔒 100% Static & Private: Pure client-side HTML, CSS, and JavaScript — no installs, no sign-in, no backend, and zero tracking.🛠️ Running LocallyNo build tools or package installs needed. Just clone the repo and open index.html through any local static server (so Web Audio can load .ogg files smoothly):git clone https://github.com/shmpocox6/kwiks.git
+cd kwiks
+npx serve .
+(Or simply play online at shmpocox6.github.io/kwiks!)<div align="center">❤️ Tribute & CreditsThis project is strictly a personal, non-commercial fan tribute.All credit for the original concept, charm, and unforgettable childhood memories goes to Michael & his brother, the creators of the original Kwiks.Made with nostalgia from Iran ✨</div>
