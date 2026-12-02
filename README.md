@@ -13,8 +13,8 @@
 <p>
   <img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Canvas" />
   <img src="https://img.shields.io/badge/Vanilla-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Vanilla JS" />
-  <img src="https://img.shields.io/badge/Dependencies-Zero-0091EA?style=for-the-badge&logo=lightning&logoColor=white" alt="Zero Dependencies" />
-  <img src="https://img.shields.io/badge/Platform-Desktop_&_Mobile-FF6D00?style=for-the-badge&logo=gamepad&logoColor=white" alt="Desktop and Mobile" />
+  <img src="https://img.shields.io/badge/Dependencies-Zero-0091EA?style=for-the-badge" alt="Zero Dependencies" />
+  <img src="https://img.shields.io/badge/Platform-Desktop_%26_Mobile-FF6D00?style=for-the-badge" alt="Desktop and Mobile" />
 </p>
 
 </div>
@@ -25,7 +25,7 @@
 
 | Uncover Hidden Artwork | Claim 75% to Clear | Dodge Every Spark |
 | :---: | :---: | :---: |
-| <img src="./1-landscape.webp" width="240" alt="Level Artwork" /> | <img src="./gamecomplete.webp" width="240" alt="Level Complete" /> | <img src="./gameover.webp" width="240" alt="Game Over" /> |
+| <img src="./assets/images/1-landscape.webp" width="240" alt="Level Artwork" /> | <img src="./assets/images/gamecomplete.webp" width="240" alt="Level Complete" /> | <img src="./assets/images/gameover.webp" width="240" alt="Game Over" /> |
 
 ---
 
